@@ -14,3 +14,4 @@ this module creates ec2 instance.
 
 * public_ip - public ip of the instance created.
 * private_ip - private ip of the instance created.
+* instance_id - id of the instance created.

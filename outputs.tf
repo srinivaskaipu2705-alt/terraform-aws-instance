@@ -8,3 +8,7 @@ output  "private_ip" {
     description = "private ip of the instance created"
 }
 
+output  "instance_id" {
+    value = aws_instance.this.id
+    description = "id of the instance created"
+}
